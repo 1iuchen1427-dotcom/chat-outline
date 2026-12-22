@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDisplayName</key>
+	<string>对话导航</string>
+	<key>CFBundleExecutable</key>
+	<string>ChatOutline</string>
+	<key>CFBundleIconFile</key>
+	<string>Nav.icns</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.dialogue.chatoutline</string>
+	<key>CFBundleName</key>
+	<string>对话导航</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.2.0</string>
+	<key>CFBundleVersion</key>
+	<string>3</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSAccessibilityUsageDescription</key>
+	<string>读取您当前打开的 ChatGPT 对话的文字、标题和位置，在点击导航时将原文滚动到可见区域。</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSScreenCaptureUsageDescription</key>
+	<string>仅在主动开启文字识别时，识别前台 ChatGPT 正文区域。图像仅在本机内存中处理。</string>
+</dict>
+</plist>
